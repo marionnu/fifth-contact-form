@@ -1,0 +1,42 @@
+.header {
+  background-color: #fff;
+  border-bottom: 1px solid #ddd;
+  padding: 20px 0;
+}
+
+.header__inner {
+  justify-content: center;
+  max-width: 960px;
+  margin: 0 auto;
+  padding: 0 20px;
+}
+
+.header__logo {
+  font-size: 24px;
+  font-weight: bold;
+  text-decoration: none;
+  color: #5c4632;
+  letter-spacing: 0.05em;
+
+}
+
+.header__logo:hover {
+  opacity: 0.8;
+}
+
+body {
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Hiragino Kaku Gothic ProN","Noto Sans JP", "メイリオ", Arial, sans-serif;
+  font-size: 16px;
+  color: #333;
+  background-color: #f7f5f2;
+  line-height: 1.6;
+  margin: 0;
+}
+
+main {
+  max-width: 960px;
+  margin: 40px auto;
+  padding: 0 20px;
+}
+
+

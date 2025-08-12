@@ -1,0 +1,149 @@
+.confirm__heading h2 {
+  text-align: center;
+  font-size: 22px;
+  font-weight: 700;
+  color: #5c4632;
+  margin: 0 0 22px;
+}
+
+.confirm-table__row {
+  border-bottom: 1px solid #e5ddd5;
+}
+.confirm-table__row:last-child {
+  border-bottom: none;
+}
+
+.confirm-table__header {
+  width: 28%;
+  min-width: 180px;
+  padding: 14px 16px;
+  background: #c2ad96;
+  color:#333;
+  text-align: left;
+  font-weight: 700;
+  vertical-align: top;
+}
+
+.confirm-table__text {
+  padding: 14px 16px;
+  background: #fff;
+  color: #333;
+  vertical-align: top;
+  word-break: break-word;
+}
+
+.confirm__content form {
+  display: inline-block;
+  margin-top: 18px;
+  margin-right: 12px;
+}
+
+.confirm__content form:last-of-type {
+  margin-right: 0;
+}
+
+.confirm__content button {
+  appearance: none;
+  border: none;
+  border-radius: 8px;
+  padding: 11px 22px;
+  background: #5c4632;
+  color: #fff;
+  font-weight: 700;
+  font-size: 14px;
+  cursor: pointer;
+  transition: background-color .2s ease, transform .05s ease;
+}
+
+.confirm__content button:hover {
+  background: #7a5d45;
+}
+
+.confirm__content button:active {
+  transform: translateY(1px);
+}
+
+@media (max-width: 640px) {
+  .confirm__content { padding: 20px; }
+  .confirm-table__header,
+  .confirm-table__text {
+    display: block;
+    width: 100%;
+  }
+  .confirm-table__header {
+    border-bottom: 1px solid #e5ddd5;
+    border-right: none;
+    border-radius: 0;
+  }
+  .confirm-table__text {
+    padding-top: 10px;
+  }
+  .confirm__content form {
+    display: block;
+    margin-right: 0;
+  }
+}
+
+.confirm__content {
+  margin: 0 auto;
+  padding: 30px 15px;
+  max-width: 1230px;
+}
+
+.confirm__heading {
+  margin-bottom: 40px;
+  text-align: center;
+}
+
+.form {
+  margin: 0 auto;
+  width: 70%;
+}
+
+.confirm-table {
+  border: 1px solid #ddd;
+}
+
+.confirm-table__inner {
+  width: 100%;
+}
+
+.confirm-table__header {
+  padding: 15px;
+  width: 20%;
+  border-bottom: 1px solid #ddd;
+  background-color: #eee;
+  font-weight: bold;
+}
+
+.confirm-table__text {
+  padding: 15px;
+  border-bottom: 1px solid #ddd;
+}
+
+.confirm-table__text input {
+  width: 100%;
+  outline: none;
+  border: none;
+}
+
+.confirm-table__row:last-child .confirm-table__header,
+.confirm-table__row:last-child .confirm-table__text {
+  border-bottom-width: 0;
+}
+
+.form__button {
+  margin-top: 30px;
+  text-align: center;
+}
+
+.form__button-submit {
+  padding: 10px;
+  width: 30%;
+  height: 50px;
+  border: none;
+  border-radius: 3px;
+  background: #000;
+  color: #fff;
+  cursor: pointer;
+}
