@@ -21,10 +21,8 @@ public function confirm(ContactRequest $request)
 {
     $inputs = $request->all();
 
-    // 電話（表示用）
     $inputs['tel'] = ($inputs['tel1'] ?? '') . '-' . ($inputs['tel2'] ?? '') . '-' . ($inputs['tel3'] ?? '');
 
-    // カテゴリ名の補完（今のままでOK）
     $inputs['category_name'] =
         optional(Category::find($inputs['category_id']))->name
         ?? optional(Category::find($inputs['category_id']))->content
@@ -41,7 +39,7 @@ public function store(ContactRequest $request)
   'first_name'  => $request->first_name,
   'gender'      => $request->gender,
   'email'       => $request->email,
-  'tel'         => $request->tel ?? $tel,   // tel が来ていればそれ、無ければ結合したもの,
+  'tel'         => $request->tel ?? $tel,
   'address'     => $request->address,
   'building'    => $request->building,
   'category_id' => $request->category_id,
@@ -52,7 +50,6 @@ public function store(ContactRequest $request)
 
 public function back(Request $request)
 {
-    // 入力値を old() に積んで、元の入力画面（/）へ戻す
     return redirect()->route('contacts.index')->withInput($request->except('_token'));
 }
 }
